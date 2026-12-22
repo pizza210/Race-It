@@ -1,0 +1,146 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/pause_menu.gd" id="1"]
+[ext_resource type="FontFile" path="res://assets/fonts/Poppins-Bold.ttf" id="2"]
+[ext_resource type="Theme" path="res://assets/theme.tres" id="theme"]
+
+[sub_resource type="StyleBoxFlat" id="panel"]
+bg_color = Color(0.05, 0.07, 0.12, 0.9)
+border_width_top = 6
+border_color = Color(1, 0.8, 0.22, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+content_margin_left = 30.0
+content_margin_top = 24.0
+content_margin_right = 30.0
+content_margin_bottom = 24.0
+
+[node name="PauseMenu" type="CanvasLayer"]
+process_mode = 3
+layer = 2
+visible = false
+script = ExtResource("1")
+
+[node name="Dim" type="ColorRect" parent="."]
+theme = ExtResource("theme")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.45)
+
+[node name="Panel" type="PanelContainer" parent="."]
+theme = ExtResource("theme")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -280.0
+offset_right = 240.0
+offset_bottom = 280.0
+theme_override_styles/panel = SubResource("panel")
+
+[node name="Box" type="VBoxContainer" parent="Panel"]
+alignment = 1
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Panel/Box"]
+theme_override_colors/font_color = Color(1, 0.82, 0.25, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 52
+text = "PAUSED"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="Panel/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 54)
+size_flags_horizontal = 4
+text = "Resume"
+
+[node name="RestartButton" type="Button" parent="Panel/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 54)
+size_flags_horizontal = 4
+text = "Restart"
+
+[node name="QuitButton" type="Button" parent="Panel/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 54)
+size_flags_horizontal = 4
+text = "Quit to Menu"
+
+[node name="Keys" type="GridContainer" parent="Panel/Box"]
+size_flags_horizontal = 4
+columns = 2
+theme_override_constants/h_separation = 22
+theme_override_constants/v_separation = 4
+
+[node name="K0" type="Label" parent="Panel/Box/Keys"]
+theme_override_colors/font_color = Color(1, 0.82, 0.25, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 17
+text = "W / Up"
+horizontal_alignment = 2
+
+[node name="D0" type="Label" parent="Panel/Box/Keys"]
+theme_override_font_sizes/font_size = 17
+text = "Accelerate"
+
+[node name="K1" type="Label" parent="Panel/Box/Keys"]
+theme_override_colors/font_color = Color(1, 0.82, 0.25, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 17
+text = "S / Down"
+horizontal_alignment = 2
+
+[node name="D1" type="Label" parent="Panel/Box/Keys"]
+theme_override_font_sizes/font_size = 17
+text = "Brake and reverse"
+
+[node name="K2" type="Label" parent="Panel/Box/Keys"]
+theme_override_colors/font_color = Color(1, 0.82, 0.25, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 17
+text = "A D / Left Right"
+horizontal_alignment = 2
+
+[node name="D2" type="Label" parent="Panel/Box/Keys"]
+theme_override_font_sizes/font_size = 17
+text = "Steer"
+
+[node name="K3" type="Label" parent="Panel/Box/Keys"]
+theme_override_colors/font_color = Color(1, 0.82, 0.25, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 17
+text = "Space"
+horizontal_alignment = 2
+
+[node name="D3" type="Label" parent="Panel/Box/Keys"]
+theme_override_font_sizes/font_size = 17
+text = "Handbrake (drift)"
+
+[node name="K4" type="Label" parent="Panel/Box/Keys"]
+theme_override_colors/font_color = Color(1, 0.82, 0.25, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 17
+text = "R"
+horizontal_alignment = 2
+
+[node name="D4" type="Label" parent="Panel/Box/Keys"]
+theme_override_font_sizes/font_size = 17
+text = "Reset to last checkpoint"
+
+[node name="K5" type="Label" parent="Panel/Box/Keys"]
+theme_override_colors/font_color = Color(1, 0.82, 0.25, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 17
+text = "Esc"
+horizontal_alignment = 2
+
+[node name="D5" type="Label" parent="Panel/Box/Keys"]
+theme_override_font_sizes/font_size = 17
+text = "Pause"
+

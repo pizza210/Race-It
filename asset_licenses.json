@@ -1,0 +1,67 @@
+{
+  "assets": [
+    {
+      "path": "assets/fonts",
+      "title": "Poppins (Bold, Medium)",
+      "author": "The Poppins Project Authors (Indian Type Foundry)",
+      "source": "https://fonts.google.com/specimen/Poppins",
+      "license": "OFL-1.1",
+      "modified": false,
+      "notes": ""
+    },
+    {
+      "path": "assets/nature",
+      "title": "KayKit Medieval Hexagon Pack (nature models)",
+      "author": "Kay Lousberg",
+      "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+      "license": "CC0-1.0",
+      "modified": false,
+      "notes": ""
+    },
+    {
+      "path": "assets/textures",
+      "title": "Road, barrier, grass and checker textures (made for this project)",
+      "author": "CodingCush",
+      "source": "https://codingcush.com",
+      "license": "CC0-1.0",
+      "modified": false,
+      "notes": ""
+    },
+    {
+      "path": "assets/theme.tres",
+      "title": "UI theme (made for this project)",
+      "author": "CodingCush",
+      "source": "https://codingcush.com",
+      "license": "CC0-1.0",
+      "modified": false,
+      "notes": ""
+    },
+    {
+      "path": "assets/ui",
+      "title": "Touch control button images (made for this project)",
+      "author": "CodingCush",
+      "source": "https://codingcush.com",
+      "license": "CC0-1.0",
+      "modified": false,
+      "notes": ""
+    },
+    {
+      "path": "assets/vehicles",
+      "title": "Free Low Poly Vehicles Pack",
+      "author": "RGS_Dev (Raphael Goncalves)",
+      "source": "https://rgsdev.itch.io/free-low-poly-vehicles-pack",
+      "license": "CC0-1.0",
+      "modified": false,
+      "notes": ""
+    },
+    {
+      "path": "sounds",
+      "title": "Engine hum, beep and chime (generated for this project)",
+      "author": "CodingCush",
+      "source": "https://codingcush.com",
+      "license": "CC0-1.0",
+      "modified": false,
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://cwdyrcrmlay4t"]
+
+[ext_resource type="PackedScene" path="res://scenes/track.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/car.tscn" id="2"]
+[ext_resource type="Script" uid="uid://b0s6ucvn080hv" path="res://scripts/chase_camera.gd" id="3"]
+[ext_resource type="Script" uid="uid://jufu2up4sl14" path="res://scripts/checkpoint_manager.gd" id="4"]
+[ext_resource type="Script" uid="uid://d1m47w6pekqcq" path="res://scripts/race_manager.gd" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/pause_menu.tscn" id="7"]
+[ext_resource type="AudioStream" uid="uid://pqeppgcqmp62" path="res://sounds/beep.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://dbkwdoeok8sos" path="res://sounds/chime.wav" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/touch_controls.tscn" id="10"]
+
+[sub_resource type="StandardMaterial3D" id="beacon_mat"]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.2, 0.95, 1, 0.55)
+
+[sub_resource type="TorusMesh" id="beacon_mesh"]
+material = SubResource("beacon_mat")
+inner_radius = 8.2
+outer_radius = 8.8
+rings = 48
+ring_segments = 12
+
+[node name="Race" type="Node3D" unique_id=1158280223]
+
+[node name="Track" parent="." unique_id=436546150 instance=ExtResource("1")]
+
+[node name="Car" parent="." unique_id=1163726575 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 82)
+
+[node name="Camera" type="Camera3D" parent="." unique_id=32887283]
+transform = Transform3D(1, 0, 0, 0, 0.94, 0.342, 0, -0.342, 0.94, 0, 4.5, 94)
+far = 2000.0
+script = ExtResource("3")
+
+[node name="Checkpoints" type="Node3D" parent="." unique_id=1962110096]
+script = ExtResource("4")
+
+[node name="Beacon" type="Node3D" parent="Checkpoints" unique_id=815098882]
+
+[node name="Ring" type="MeshInstance3D" parent="Checkpoints/Beacon" unique_id=1956495808]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+mesh = SubResource("beacon_mesh")
+
+[node name="RaceManager" type="Node" parent="." unique_id=842733045]
+script = ExtResource("5")
+
+[node name="Beep" type="AudioStreamPlayer" parent="RaceManager" unique_id=602617073]
+stream = ExtResource("8")
+volume_db = -6.0
+
+[node name="Chime" type="AudioStreamPlayer" parent="RaceManager" unique_id=322092083]
+stream = ExtResource("9")
+volume_db = -4.0
+
+[node name="HUD" parent="." unique_id=208772491 instance=ExtResource("6")]
+
+[node name="TouchControls" parent="." unique_id=1999913216 instance=ExtResource("10")]
+
+[node name="PauseMenu" parent="." unique_id=886367815 instance=ExtResource("7")]
