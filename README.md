@@ -1,2 +1,34 @@
 # Race-In
+Playable Link: 
+
+An arcade racing game with checkpoints and 3 laps, Made by using Godot and gdscript.
+
+# Controls
+[W] or [up arrow] = Move Forward
+[S] or [down arrow] = Move Backward
+[A] or [left arrow]= Move Left
+[D] or [right arrow] = Move Right
+[Space] = Handbrake
+[Esc] = Pause
+[R] = Reset
+
+# How to play?
+Its a simple arcade racing game with 3 laps, Create your best score and then beat your best score again, The game only remember best lap score.
+
+
+# Experience
+This is First Time I worked on a racing game, It's a very small project but I learnt a lot from this, Sometime I got stuck in annoying errors but after finally solving the error that relief is amazing (/U/w/U/).
+
+# Credit
+Sports car model: Free Low Poly Vehicles Pack by RGS_Dev (CC0).
+Trees, rocks, hills and clouds: KayKit Medieval Hexagon Pack by Kay Lousberg (CC0).
+Road, wall and grass textures, sounds and touch button art: made by CodingCush for this project (CC0).
+Font: Poppins (SIL Open Font License).
+Game engine: Godot Engine (MIT licence).
+
+# AI USE
+Tbh I used little bit AI for debugging and when I got stuck in some kind of Error I asked AI for guidance instead of copy-pasting (>-<).
+
+# Note To Reviewers:
+Don't forget to use Handbrakes, It's so fun. Also My record is 0:34:65 try to break it(^.<).
 
