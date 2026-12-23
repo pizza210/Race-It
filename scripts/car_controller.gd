@@ -42,7 +42,7 @@ const WHEEL := "Model/Sports/Sports wheel "
 
 var speed := 0.0
 var steer := 0.0
-var can_drive := true
+var can_drive := false
 
 @onready var model = $Model
 @onready var body = $Model/Sports/Sports
