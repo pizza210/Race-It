@@ -30,7 +30,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5.4905167)
 [node name="Track" parent="." unique_id=436546150 instance=ExtResource("1")]
 
 [node name="Car" parent="." unique_id=1163726575 instance=ExtResource("2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 82)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 94.6993)
+body_color = Color(1, 0.9805305, 0.9650614, 1)
 
 [node name="Camera" type="Camera3D" parent="." unique_id=32887283]
 transform = Transform3D(1, 0, 0, 0, 0.93973505, 0.34190363, 0, -0.34190363, 0.93973505, -0.5351434, 4.2928953, 94.053185)

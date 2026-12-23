@@ -71,6 +71,8 @@ func _physics_process(delta):
 	move_and_slide()
 	if is_on_wall() and abs(speed) > STOP_SPEED:
 		glide_along_wall(delta)
+	tilt_to_ground(delta)
+	spin_wheels(delta)
 	
 	
 func turn(throttle, delta):
@@ -137,7 +139,24 @@ func glide_along_wall(delta):
 		var angle = forward.signed_angle_to(along, Vector3.UP)
 		rotate_y(angle * WALL_ALIGN * delta)
 		
-		
+
+func tilt_to_ground(delta):
+	#lean the car model so it sits flat on hills
+	var up = Vector3.UP
+	if is_on_floor():
+		up = global_basis.inverse() * get_floor_normal()
+	var target = Basis(Quaternion(Vector3.UP, up))
+	var weight = TILT_SMOOTH * delta
+	model.basis = model.basis.slerp(target, weight)
+
+func spin_wheels(delta):
+	var spin = speed / WHEEL_RADIUS * delta
+	for wheel in [wheel_fl, wheel_fr, wheel_rl, wheel_rr]:
+		wheel.rotation.x += spin
+	wheel_fl.rotation.y = steer * WHEEL_TURN
+	wheel_fr.rotation.y = steer * WHEEL_TURN
+
+
 func paint(color):
 	# the body color is its own material: copy it,
 	# change the color, and put the copy on the car
