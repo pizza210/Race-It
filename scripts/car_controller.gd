@@ -165,6 +165,17 @@ func paint(color):
 	mat.albedo_color = color
 	body.set_surface_override_material(0, mat)
 	
-	
+
+func reset_to(spot):
+	global_transform = spot
+	velocity = Vector3.ZERO
+	speed = 0.0
+	reset_physics_interpolation()
+
+
 func speed_ratio():
 	return abs(speed) / max_speed
+
+
+func speed_kmh():
+	return abs(speed) * 3.6

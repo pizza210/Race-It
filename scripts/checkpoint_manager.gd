@@ -7,6 +7,7 @@ signal lap_finished
 # checkpoint 0 is the start / finish line
 const COUNT := 8
 const GATE_SIZE := Vector3(16, 8, 3)
+const RESET_HEIGHT = 1
 
 # where each checkpoints is
 var spots = []
@@ -48,3 +49,8 @@ func _on_gate(body, index):
 		lap_finished.emit()
 	next = (next + 1) % COUNT
 	beacon.global_transform = spots[next]
+	
+	
+func last_spot():
+	var lift = Vector3.UP * RESET_HEIGHT
+	return spots[last].translated(lift)
