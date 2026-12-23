@@ -1,5 +1,5 @@
 # Race-In
-Playable Link: 
+Playable Link: https://lemmepanic.itch.io/race-it
 
 An arcade racing game with checkpoints and 3 laps, Made by using Godot and gdscript.
 
@@ -9,7 +9,6 @@ An arcade racing game with checkpoints and 3 laps, Made by using Godot and gdscr
 [A] or [left arrow]= Move Left
 [D] or [right arrow] = Move Right
 [Space] = Handbrake
-[Esc] = Pause
 [R] = Reset
 
 # How to play?
