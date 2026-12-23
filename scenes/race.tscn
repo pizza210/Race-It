@@ -10,6 +10,7 @@
 [ext_resource type="AudioStream" uid="uid://pqeppgcqmp62" path="res://sounds/beep.wav" id="8"]
 [ext_resource type="AudioStream" uid="uid://dbkwdoeok8sos" path="res://sounds/chime.wav" id="9"]
 [ext_resource type="PackedScene" path="res://scenes/touch_controls.tscn" id="10"]
+[ext_resource type="Script" uid="uid://dhy6jjr8hv6lk" path="res://scenes/ghost_car.gd" id="11_cd6ng"]
 
 [sub_resource type="StandardMaterial3D" id="beacon_mat"]
 transparency = 1
@@ -63,3 +64,6 @@ volume_db = -4.0
 [node name="TouchControls" parent="." unique_id=1999913216 instance=ExtResource("10")]
 
 [node name="PauseMenu" parent="." unique_id=886367815 instance=ExtResource("7")]
+
+[node name="GhostCar" type="Node3D" parent="." unique_id=1377945860]
+script = ExtResource("11_cd6ng")
