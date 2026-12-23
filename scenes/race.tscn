@@ -25,6 +25,7 @@ rings = 48
 ring_segments = 12
 
 [node name="Race" type="Node3D" unique_id=1158280223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5.4905167)
 
 [node name="Track" parent="." unique_id=436546150 instance=ExtResource("1")]
 
@@ -32,7 +33,7 @@ ring_segments = 12
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 82)
 
 [node name="Camera" type="Camera3D" parent="." unique_id=32887283]
-transform = Transform3D(1, 0, 0, 0, 0.94, 0.342, 0, -0.342, 0.94, 0, 4.5, 94)
+transform = Transform3D(1, 0, 0, 0, 0.93973505, 0.34190363, 0, -0.34190363, 0.93973505, -0.5351434, 4.2928953, 94.053185)
 far = 2000.0
 script = ExtResource("3")
 
