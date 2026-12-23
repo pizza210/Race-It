@@ -2,6 +2,9 @@
 Playable Link: https://lemmepanic.itch.io/race-it
 
 An arcade racing game with checkpoints and 3 laps, Made by using Godot and gdscript.
+<img width="1270" height="714" alt="2" src="https://github.com/user-attachments/assets/39865f00-0465-4b25-b600-300c620193cd" />
+<img width="1101" height="617" alt="last" src="https://github.com/user-attachments/assets/2ba8a56a-34f2-4adb-806d-4875b87ad4e7" />
+
 
 # Controls
 [W] or [up arrow] = Move Forward
@@ -13,7 +16,7 @@ An arcade racing game with checkpoints and 3 laps, Made by using Godot and gdscr
 
 # How to play?
 Its a simple arcade racing game with 3 laps, Create your best score and then beat your best score again, The game only remember best lap score.
-
+Currently Mobile version is not optimized.
 
 # Experience
 This is First Time I worked on a racing game, It's a very small project but I learnt a lot from this, Sometime I got stuck in annoying errors but after finally solving the error that relief is amazing (/U/w/U/).
